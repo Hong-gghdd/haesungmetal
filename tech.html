@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>설비현황 | 대성금속 & 해성메탈</title>
+    <style>
+        body { font-family: sans-serif; margin: 0; line-height: 1.6; }
+        header { background: #002d56; color: white; padding: 20px; display: flex; justify-content: space-between; align-items: center; }
+        nav a { color: white; text-decoration: none; margin-left: 30px; font-weight: bold; }
+        
+        /* 다른 페이지와 동일하게 1100px로 유지 */
+        .container { padding: 50px; max-width: 1100px; margin: auto; }
+        
+        h2 { border-bottom: 2px solid #002d56; padding-bottom: 10px; color: #002d56; }
+        h3 { margin-top: 40px; color: #002d56; border-left: 5px solid #002d56; padding-left: 10px; }
+        
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; font-size: 14px; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: center; }
+        th { background: #f4f4f4; color: #002d56; }
+        .text-left { text-align: left; padding-left: 20px; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo" style="cursor:pointer;" onclick="location.href='main.html'">대성금속 · 해성메탈</div>
+        <nav>
+            <a href="main.html">HOME</a>
+            <a href="about.html">회사소개</a>
+            <a href="products.html">제품안내</a>
+            <a href="tech.html">설비현황</a>
+            <a href="contact.html">고객문의</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2>Production Facilities</h2>
+        
+        <h3>1. 단조 및 가공 설비 현황</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>설비명</th>
+                    <th>규격 및 수량</th>
+                    <th>주요 특징 및 성능</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>PCS 프레스 (4차원)</strong></td>
+                    <td>200톤 ~ 60톤 (총 9기)</td>
+                    <td class="text-left">공압식 프레스로 2D/3D/4D 정밀 단조 및 복잡한 설계 제품 구현</td>
+                </tr>
+                <tr>
+                    <td><strong>탭핑 전용기 (중대형)</strong></td>
+                    <td>12축 / 4축 / 3축 / 2축 (총 9기)</td>
+                    <td class="text-left">1회 다공정 가공으로 최적화된 생산성 및 1공정 1제품 정밀 가공</td>
+                </tr>
+                <tr>
+                    <td><strong>로타리식 자동 가공기</strong></td>
+                    <td>150mm (4대) 등</td>
+                    <td class="text-left">유압식 타입 가공기로 수전금구 제품 생산 최적화</td>
+                </tr>
+                <tr>
+                    <td><strong>단조 포마기 (자동)</strong></td>
+                    <td>꽁지대용 / 너트용 (각 1기)</td>
+                    <td class="text-left">자동 단조 공정을 통한 효율적인 대량 생산 체계 구축</td>
+                </tr>
+                <tr>
+                    <td><strong>기타 가공 설비</strong></td>
+                    <td>스핀들 가공 자동반, 나사반 등</td>
+                    <td class="text-left">스핀들 일체형 및 전용기 SUB 설비를 통한 가공 정밀도 향상</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3>2. 품질 검사 및 시험 설비</h3>
+        <p style="margin-top: 10px; font-size: 0.9rem; color: #666;">* KS/KC 인증 규정에 의거한 전수 검사 및 정밀 시험 설비를 운영하고 있습니다.</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>검사 항목</th>
+                    <th>보유 설비 명칭</th>
+                    <th>주요 성능 / 제조사</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>내압 성능 시험</strong></td>
+                    <td>내압 성능 시험기 (2대)</td>
+                    <td>1.0(0.05) MPa / 금강산업</td>
+                </tr>
+                <tr>
+                    <td><strong>물충격 한계 시험</strong></td>
+                    <td>물충격 한계성능 시험기 (1대)</td>
+                    <td>2.0(0.05) MPa / 자체제작</td>
+                </tr>
+                <tr>
+                    <td><strong>내구성 시험</strong></td>
+                    <td>내구성능 시험기 (1대)</td>
+                    <td>1.0(0.05) MPa / 자체제작</td>
+                </tr>
+                <tr>
+                    <td><strong>표면 도금 측정</strong></td>
+                    <td>도금 두께 측정기 (1대)</td>
+                    <td>0.01~100μm / ELEC FINE</td>
+                </tr>
+                <tr>
+                    <td><strong>정밀 치수 측정</strong></td>
+                    <td>디지털 캘리퍼스, 마이크로미터 등</td>
+                    <td>0.01mm 단위 정밀 측정 / MITUTOYO</td>
+                </tr>
+                <tr>
+                    <td><strong>나사 게이지 검사</strong></td>
+                    <td>PF, PJ, PT 나사 게이지 (링/플러그)</td>
+                    <td>규격별 전수 검사 가능 / SHS, KOGA</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

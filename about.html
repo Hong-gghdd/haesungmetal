@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>회사소개 | 대성금속 & 해성메탈</title>
+    <style>
+        body { font-family: sans-serif; margin: 0; line-height: 1.6; }
+        header { background: #002d56; color: white; padding: 20px; display: flex; justify-content: space-between; align-items: center; }
+        nav a { color: white; text-decoration: none; margin-left: 30px; font-weight: bold; }
+        .container { padding: 50px; max-width: 1000px; margin: auto; }
+        .company-info { display: flex; gap: 40px; margin-top: 30px; text-align: left; }
+        .info-box { flex: 1; border: 1px solid #ddd; padding: 20px; border-radius: 10px; }
+        h2 { border-bottom: 2px solid #002d56; padding-bottom: 10px; color: #002d56; }
+        
+        /* 리스트 스타일 설정 */
+        .list-section { margin-top: 50px; text-align: left; }
+        .data-list { list-style: none; padding: 0; margin-top: 20px; }
+        .data-list li { margin-bottom: 15px; font-size: 14px; }
+        .data-list li strong { color: #002d56; display: block; margin-bottom: 3px; }
+        
+        /* 특허 표 스타일 */
+        .patent-table { width: 100%; border-collapse: collapse; margin-top: 15px; font-size: 14px; }
+        .patent-table th, .patent-table td { border: 1px solid #ddd; padding: 10px; text-align: left; }
+        .patent-table th { background-color: #f8f9fa; color: #002d56; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo" style="cursor:pointer;" onclick="location.href='main.html'">대성금속 · 해성메탈</div>
+        <nav>
+            <a href="main.html">HOME</a>
+            <a href="about.html">회사소개</a>
+            <a href="products.html">제품안내</a>
+            <a href="tech.html">설비현황</a>
+            <a href="contact.html">고객문의</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2>Company Overview</h2>
+        <div class="company-info">
+            <div class="info-box">
+                <h3>대성금속 (본사)</h3>
+                <p><strong>대표자:</strong> 임헌덕</p>
+                <p><strong>설립일:</strong> 1988. 03. 01</p>
+                <p><strong>주요사업:</strong> 황동 2, 3차원 단조</p>
+                <p><strong>주소:</strong> 경기도 화성시 마도면 쌍송리 672-7</p>
+            </div>
+            <div class="info-box">
+                <h3>해성메탈 (자회사)</h3>
+                <p><strong>대표자:</strong> 이순덕</p>
+                <p><strong>설립일:</strong> 2015. 09. 01</p>
+                <p><strong>주요사업:</strong> 수전금구류 제품 생산</p>
+                <p><strong>주소:</strong> 경기도 화성시 마도공단로 5길 17</p>
+            </div>
+        </div>
+        
+        <div class="list-section">
+            <h3>조직 구성</h3>
+            <p>품질보증부, 생산부, 영업부, 관리부 등 체계적인 조직력을 바탕으로 최상의 품질을 보증합니다.</p>
+        </div>
+
+        <div class="list-section">
+            <h3>조직도</h3>
+            <img src="https://lh3.googleusercontent.com/d/123WFkE1bTkNlETrwMg0Nn-_fkDRLsa5D" alt="조직도" style="width:100%; max-width:800px; display:block; margin: 20px 0; border-radius:10px;">
+        </div>
+
+        <div class="list-section">
+            <h3>인증 현황</h3>
+            <ul class="data-list">
+                <li><strong>1. KS Q ISO 9001:2009 / ISO 9001:2008 인증</strong> (수도꼭지, 위생도기부속, 수도용관이음쇠 등 가공 및 생산)</li>
+                <li><strong>2. KC위생안전기준 인증(한국상하수도협회)</strong> (관붙이 앵글밸브, 가로꼭지)</li>
+                <li><strong>3. KS 제품인증(한국표준협회)</strong> (관붙이 앵글밸브, 가로꼭지)</li>
+                <li><strong>4. KC위생안전기준 인증(한국상하수도협회)</strong> (수도용앵글밸브 15A, 20A)</li>
+                <li><strong>5. KS 제품인증(한국표준협회)</strong> (수도용앵글밸브 인증 취득)</li>
+                <li><strong>6. KS 제품인증(한국건설생활환경시험연구원)</strong> (KS B 2369 대변기 세척밸브)</li>
+                <li><strong>7. KC 제품인증(한국물기술인증원)</strong> (싱크/세면 한개레버식 수도꼭지)</li>
+                <li><strong>8. KS 제품인증(한국건설생활환경시험연구원)</strong> (싱크/세면 한개레버식 수도꼭지 등)</li>
+            </ul>
+        </div>
+
+        <div class="list-section">
+            <h3>특허 및 실용신안 현황</h3>
+            <p style="margin-top:20px; font-weight:bold; color:#002d56;">[특허]</p>
+            <table class="patent-table">
+                <thead>
+                    <tr><th>명칭</th><th>관련내용</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>편심형 수전연결구</td><td>C링 및 리베이트 공법</td></tr>
+                    <tr><td>수도꼭지밸브 샤프트 자동조립장치</td><td>스핀들 일체형 공법</td></tr>
+                    <tr><td>세면대용 록너트 신속체결장치</td><td>세면대 하부부속 신속체결</td></tr>
+                    <tr><td>세면대용 SLIM형 수전</td><td>단조 SLIM 수전 공법</td></tr>
+                </tbody>
+            </table>
+
+            <p style="margin-top:30px; font-weight:bold; color:#002d56;">[디자인]</p>
+            <table class="patent-table">
+                <thead>
+                    <tr><th>명칭</th><th>관련내용</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>관이음매</td><td>C링 및 리베이트 공법</td></tr>
+                    <tr><td>관이음매</td><td>스핀들 일체형 공법</td></tr>
+                    <tr><td>유량조절용 앵글밸브</td><td>세면대 하부 부속 신속체결</td></tr>
+                    <tr><td>유량조절용 앵글밸브</td><td>단조 SLIM 수전 공법</td></tr>
+                    <tr><td>앵글밸브</td><td>단조 편심</td></tr>
+                    <tr><td>수세밸브 몸체</td><td>스핀들 일체형 공법</td></tr>
+                    <tr><td>수세밸브 몸체</td><td>세면대 하부 부속 신속체결</td></tr>
+                    <tr><td>세면대용 록너트</td><td>단조 SLIM 수전 공법</td></tr>
+                    <tr><td>편심형 수전 연결구</td><td>C링 및 리베이트 공법</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>
