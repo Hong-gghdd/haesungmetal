@@ -22,7 +22,8 @@ img{max-width:100%;display:block}
 .logo .amp{color:var(--sub);font-weight:400}
 .logo span{white-space:nowrap}
 #header:not(.on):not(.sub) .logo span{color:#fff}
-#header:not(.on):not(.sub) .logo img{background:rgba(255,255,255,.92);border-radius:6px;padding:3px 5px}
+#header:not(.on):not(.sub) .logo img{filter:brightness(0) invert(1) drop-shadow(0 1px 3px rgba(0,0,0,.35))}
+.logo img{transition:filter .3s}
 #header:not(.on):not(.sub) .logo .amp{color:rgba(255,255,255,.7)}
 #gnb{margin-left:auto;display:flex;height:100%}
 #gnb>li{list-style:none;position:relative;height:100%}
