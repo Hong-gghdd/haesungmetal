@@ -108,7 +108,10 @@ section{padding:120px 0}
 /* clients */
 .m-client{padding:90px 0;border-bottom:1px solid var(--line)}
 .m-client ul{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;list-style:none}
-.m-client li{padding:18px 34px;border:1px solid var(--line);font-weight:700;font-size:18px;color:#3c4558}
+.m-client li{width:210px;height:100px;display:flex;align-items:center;justify-content:center;border:1px solid var(--line);background:#fff;padding:0 24px}
+.m-client li img{max-width:100%;max-height:30px;width:auto;height:auto}
+.m-client li.tall img{max-height:58px}
+@media (max-width:760px){.m-client li{width:calc(50% - 7px);height:80px}}
 
 /* location (main) */
 .m-loc .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:stretch}
