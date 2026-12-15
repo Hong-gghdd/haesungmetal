@@ -262,3 +262,5 @@ table.tbl{width:100%;border-collapse:collapse;background:#fff;font-size:15px}
   .hero .scroll{display:none}
   .form{padding:26px}
 }
+
+.biz-row>*,.machine>*,.mach>*,.m-loc .wrap>*,.greet>*,.info2>*,.pat>*{min-width:0}
