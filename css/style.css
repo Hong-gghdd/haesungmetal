@@ -426,3 +426,8 @@ html[lang="zh-CN"] body{font-family:Pretendard,"PingFang SC","Microsoft YaHei","
 }
 html[lang="zh-CN"] body{word-break:normal;line-break:strict}
 .m-num li,.m-cl .half{min-width:0}
+/* hero arrows: move to bottom-right so they never cover the headline */
+.hero>.arr{top:auto;bottom:40px;transform:none;width:52px;height:52px;font-size:22px}
+.hero>.prev{left:auto;right:108px}.hero>.next{right:40px}
+.hero .slide:first-child img{object-position:20% center}
+.hero .scroll{display:none}
